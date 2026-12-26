@@ -1,0 +1,37 @@
+[package]
+name = "cliper-hook-testing"
+description = "A stand-in for an OpenGL game and the tests of the hook. Never shipped"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "cliper-standin"
+path = "src/bin/standin.rs"
+
+[[bin]]
+name = "hook-bench"
+path = "src/bin/bench.rs"
+
+[dependencies]
+cliper-game-hook = { path = "../receiver" }
+cliper-hook-link = { path = "../link" }
+minhook = "0.9"
+
+[dependencies.windows]
+workspace = true
+features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Direct3D",
+  "Win32_Graphics_Direct3D11",
+  "Win32_Graphics_Dxgi",
+  "Win32_Graphics_Dxgi_Common",
+  "Win32_Graphics_Gdi",
+  "Win32_Graphics_OpenGL",
+  "Win32_Security",
+  "Win32_System_LibraryLoader",
+  "Win32_System_ProcessStatus",
+  "Win32_System_Performance",
+  "Win32_System_Threading",
+  "Win32_UI_WindowsAndMessaging",
+]

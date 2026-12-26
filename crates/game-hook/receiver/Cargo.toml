@@ -1,0 +1,24 @@
+[package]
+name = "cliper-game-hook"
+description = "Receives the pictures of a game from the hook inside it, and knows which games may be hooked"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+cliper-hook-link = { path = "../link" }
+serde = { version = "1", features = ["derive"] }
+
+[dependencies.windows]
+workspace = true
+features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Direct3D11",
+  "Win32_Graphics_Dxgi",
+  "Win32_Graphics_Dxgi_Common",
+  "Win32_Security",
+  "Win32_System_LibraryLoader",
+  "Win32_System_SystemInformation",
+  "Win32_System_Threading",
+  "Win32_UI_WindowsAndMessaging",
+]

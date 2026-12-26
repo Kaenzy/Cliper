@@ -1,0 +1,17 @@
+[package]
+name = "cliper-hook-link"
+description = "What both sides of the hook share: the memory block and the test which games are included"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies.windows]
+workspace = true
+features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_System_Memory",
+  "Win32_System_Performance",
+  "Win32_System_Threading",
+  "Win32_UI_WindowsAndMessaging",
+]

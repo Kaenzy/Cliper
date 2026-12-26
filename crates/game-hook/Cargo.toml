@@ -1,0 +1,17 @@
+# A workspace of its own, so that Cliper builds the same with or without this folder.
+[workspace]
+resolver = "2"
+members = ["link", "dll", "receiver", "testing"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[workspace.dependencies]
+windows = "0.62"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

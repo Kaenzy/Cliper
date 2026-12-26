@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/engine", "crates/cli", "app/src-tauri"]
+exclude = ["crates/game-hook"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

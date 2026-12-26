@@ -1,0 +1,19 @@
+Cliper is built with the work of others. Thank you!
+
+FFmpeg         LGPL 3.0        https://ffmpeg.org
+               Used as a separate program (ffmpeg.exe), unchanged. The full licence is in ffmpeg.txt.
+               Build and source code: https://github.com/BtbN/FFmpeg-Builds (n8.1 lgpl)
+Mediabunny     MPL 2.0         https://github.com/Vanilagy/mediabunny
+Tauri          MIT/Apache 2.0  https://github.com/tauri-apps/tauri
+Svelte         MIT             https://github.com/sveltejs/svelte
+Lucide icons   ISC             https://github.com/lucide-icons/lucide
+Geist          OFL 1.1         https://github.com/vercel/geist-font
+SQLite         Public domain   https://sqlite.org
+rusqlite       MIT             https://github.com/rusqlite/rusqlite
+ureq           MIT/Apache 2.0  https://github.com/algesten/ureq
+MinHook        BSD 2-Clause    https://github.com/TsudaKageyu/minhook
+               Copyright (C) 2009-2017 Tsuda Kageyu. Contains Hacker Disassembler Engine,
+               Copyright (c) 2008-2009 Vyacheslav Patkov. The full licence is in minhook.txt.
+minhook        MIT             https://crates.io/crates/minhook
+windows-rs     MIT/Apache 2.0  https://github.com/microsoft/windows-rs
+serde          MIT/Apache 2.0  https://github.com/serde-rs/serde

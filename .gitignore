@@ -1,0 +1,22 @@
+# Secrets
+/secrets/
+client_secret*.json
+.env*
+
+# Builds
+target/
+/target-app/
+/dist/
+/app/dist/
+/app/src-tauri/gen/
+node_modules/
+*.exe
+*.pdb
+*.log
+
+# FFmpeg, see docs/BUILD.md
+/vendor/
+
+# Clips
+*.mp4
+!/app/src-tauri/tests/sample.mp4

@@ -1,0 +1,15 @@
+[package]
+name = "cliper-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "cliper-cli"
+path = "src/main.rs"
+
+[[bin]]
+name = "cliper-speedtest"
+path = "src/bin/speedtest.rs"
+
+[dependencies]
+cliper-engine = { path = "../engine" }
